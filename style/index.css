@@ -710,9 +710,9 @@ footer strong {
   }
 }
 
-html {
+/* html {
   scroll-behavior: smooth;
-}
+} */
 
 .footer-logo a {
   color: inherit;
