@@ -86,10 +86,6 @@ header {
   flex-shrink: 0;
 }
 
-.brand-logo span {
-  color: var(--amber);
-}
-
 nav ul {
   list-style: none;
   display: flex;
@@ -726,9 +722,11 @@ footer strong {
   padding-top: 10px;
   padding-bottom: 10px;
   text-align: center;
-  background-color: #94a3b8;
+  background-color: var(--amber);
   border-radius: 8px;
   border: none;
+  color: #0f294a;
+  font-weight: bold;
 }
 .footer-meta a {
   text-decoration: none;
