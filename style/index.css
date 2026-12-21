@@ -740,3 +740,7 @@ footer strong {
 .span-text {
   margin-right: 8rem;
 }
+
+.mail-link {
+  color: gray;
+}
